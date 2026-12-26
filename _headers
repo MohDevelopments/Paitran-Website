@@ -1,0 +1,6 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; font-src data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-6kp6l4tZgJ04AhYfszR17e2CfcIRsRSmZpd87rK3GU4='; connect-src https://formsubmit.co; form-action https://formsubmit.co; frame-ancestors 'none'; base-uri 'none'

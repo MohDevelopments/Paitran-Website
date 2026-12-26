@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paitran.com/sitemap.xml
